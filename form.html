@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION-FORM</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container py-4">
+        <h1 class="registration">Registration-Form</h1>
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input class="form-control" type="text">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Country</label>
+            <select class="form-select">
+                <option>India</option>
+                <option>Pakistan</option>
+                <option>Bangladesh</option>
+                <option>Nepal</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="5" placeholder="Hey there! Got something to say twin?"></textarea>
+        </div>
+
+        <div class="d-flex gap-5">
+        <div class="form-check" id="box">
+            <input class="form-check-input" id="sale" type="checkbox">
+            <label class="form-check-label" for="sale">Music</label>
+        </div>
+        <div class="form-check" id="box">
+            <input type="checkbox" id="sale" class="form-check-input">
+            <label type="form-check-label" for="sale">Sports</label>
+        </div>
+        <div class="form-check form-switch" id="box">
+            <input type="checkbox" role="switch" class="form-check-input" id="notif">
+            <label type="form-check-label" for="notif">Notify</label>
+        </div>
+        </div>
+        <button class="submit-button">Submit</button>
+    </div>
+</body>
+</html>

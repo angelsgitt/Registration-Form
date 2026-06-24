@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(75, 91, 162);
+}
+
+.container {
+    border-radius: 20px;
+    margin-top: 40px;
+    border: 3px solid rgb(16, 5, 66);
+    background-color: rgb(193, 197, 233);
+    font-size: 13px;
+}
+
+.registration {
+    font-size: 30px;
+    padding-bottom: 20px;
+}
+
+.submit-button {
+    margin-top: 10px;
+    background-color: rgb(43, 97, 190);
+    color: white;
+    padding: 5px 40px;
+    border: none;
+    border-radius: 5px;
+    transition: opacity 0.15;
+}
+
+.submit-button:hover {
+    opacity: 0.8;
+}
+
+.submit-button:active {
+    background-color: white;
+    border: 1px solid rgb(43, 97, 190);
+    color: rgb(43, 97, 190);
+    font-weight: bold;
+}
